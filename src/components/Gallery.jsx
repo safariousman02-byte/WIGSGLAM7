@@ -1,6 +1,6 @@
-import wig5 from "../assets/wig5.jpg";
-import wig6 from "../assets/wig6.jpg";
-import wig7 from "../assets/wig7.jpg";
+import wig5 from "../assets/wig5.png";
+import wig6 from "../assets/wig6.png";
+import wig7 from "../assets/wig7.png";
 
 export default function Gallery() {
   return (

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
-import heroImg from "../assets/wig1.jpg"; // Replace with your main hero image
+import heroImg from "../assets/wig1.png"; // Replace with your main hero image
 
 export default function Hero() {
   const heroRef = useRef(null);

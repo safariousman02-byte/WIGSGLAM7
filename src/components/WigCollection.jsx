@@ -1,8 +1,8 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
-import wig2 from "../assets/wig2.jpg";
-import wig3 from "../assets/wig3.jpg";
-import wig4 from "../assets/wig4.jpg";
+import wig2 from "../assets/wig2.png";
+import wig3 from "../assets/wig3.png";
+import wig4 from "../assets/wig4.png";
 
 const wigs = [
   { id: 1, name: "The Signature Straight", price: "20,000 FRS", img: wig2 },

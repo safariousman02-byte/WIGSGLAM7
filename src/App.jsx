@@ -1,19 +1,42 @@
-function App() {
+import { useEffect } from "react";
+import Lenis from "lenis";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+// Import your sections
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import WigCollection from "./components/WigCollection";
+import Services from "./components/Services";
+import Gallery from "./components/Gallery";
+import Testimonials from "./components/Testimonials";
+import Booking from "./components/Booking";
+import Footer from "./components/Footer";
+
+gsap.registerPlugin(ScrollTrigger);
+
+export default function App() {
+  // Setup Lenis smooth scrolling
+  useEffect(() => {
+    const lenis = new Lenis();
+    lenis.on("scroll", ScrollTrigger.update);
+    gsap.ticker.add((time) => {
+      lenis.raf(time * 1000);
+    });
+    gsap.ticker.lagSmoothing(0);
+    return () => lenis.destroy();
+  }, []);
+
   return (
-    <div className="min-h-screen bg-gray-100 flex items-center justify-center">
-      <div className="bg-white p-8 rounded-xl shadow-lg text-center max-w-sm">
-        <h1 className="text-2xl font-bold text-gray-800 mb-4">
-          Tailwind Works!
-        </h1>
-        <p className="text-gray-600 mb-6">
-          This card is styled using utility classes.
-        </p>
-        <button className="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">
-          Click Me
-        </button>
-      </div>
+    <div className="bg-[#FAF5EF] text-[#2A2A2A] font-sans overflow-hidden">
+      <Navbar />
+      <Hero />
+      <WigCollection />
+      <Services />
+      <Gallery />
+      <Testimonials />
+      <Booking />
+      <Footer />
     </div>
   );
 }
-
-export default App;

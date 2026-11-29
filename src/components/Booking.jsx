@@ -22,7 +22,7 @@ export default function Booking() {
               name="name"
               type="text"
               className="w-full bg-white/50 border border-white/50 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-burgundy"
-              placeholder="Jane Doe"
+              placeholder="Enter your name"
             />
           </div>
           <div>

@@ -3,11 +3,33 @@ import gsap from "gsap";
 import wig2 from "../assets/wig2.png";
 import wig3 from "../assets/wig3.png";
 import wig4 from "../assets/wig4.png";
+import nbp1 from "../assets/nbp1.jpg";
+import nbp2 from "../assets/nbp2.jpg";
+import nbp3 from "../assets/nbp3.jpg";
+import nbp4 from "../assets/nbp4.jpg";
+import nbp5 from "../assets/nbp5.jpg";
+import nbp6 from "../assets/nbp6.jpg";
+import nbp7 from "../assets/nbp7.jpg";
+import nbp8 from "../assets/nbp8.jpg";
+import nbp9 from "../assets/nbp9.jpg";
+import nbp10 from "../assets/nbp10.jpg";
 
 const wigs = [
-  { id: 1, name: "The Signature Straight", price: "20,000 FRS", img: wig2 },
-  { id: 2, name: "Ocean Waves", price: "25,000 FRS", img: wig3 },
-  { id: 3, name: "Natural Curls", price: "22,000 FRS", img: wig4 },
+  { id: 0, name: "The Signature Straight", price: "20,000 FRS", img: wig2 },
+  { id: 1, name: "Ocean Waves", price: "25,000 FRS", img: wig3 },
+  { id: 2, name: "Natural Curls", price: "22,000 FRS", img: wig4 },
+  { id: 3, name: "Natural Curls", price: "22,000 FRS", img: nbp1 },
+  { id: 4, name: "Natural Curls", price: "22,000 FRS", img: nbp2 },
+  { id: 5, name: "Natural Curls", price: "22,000 FRS", img: nbp3 },
+  { id: 6, name: "Natural Curls", price: "22,000 FRS", img: nbp4 },
+  { id: 7, name: "Natural Curls", price: "22,000 FRS", img: nbp5 },
+  { id: 8, name: "Natural Curls", price: "22,000 FRS", img: nbp6 },
+  { id: 9, name: "Natural Curls", price: "22,000 FRS", img: nbp7 },
+  { id: 10, name: "Natural Curls", price: "22,000 FRS", img: nbp8 },
+  { id: 11, name: "Natural Curls", price: "22,000 FRS", img: nbp9 },
+  { id: 12, name: "Natural Curls", price: "22,000 FRS", img: nbp10 },
+  { id: 13, name: "Natural Curls", price: "22,000 FRS", img: nbp10 },
+  { id: 14, name: "Natural Curls", price: "22,000 FRS", img: nbp10 },
 ];
 
 export default function WigCollection() {

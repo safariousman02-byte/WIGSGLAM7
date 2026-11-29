@@ -9,43 +9,23 @@ export default function Booking() {
   };
 
   return (
-    <section id="booking" className="py-24 md:py-40 px-6">
-      <div className="max-w-2xl mx-auto bg-white/20 backdrop-blur-xl border border-white/30 p-8 md:p-12 rounded-3xl shadow-[0_20px_60px_rgba(91,16,48,0.15)]">
-        <h2 className="font-serif text-4xl text-center mb-8 text-burgundy">
-          Book Your Appointment
-        </h2>
-        <form onSubmit={handleSubmit} className="space-y-6">
-          <div>
-            <label className="block text-sm font-medium mb-2">Your Name</label>
-            <input
-              required
-              name="name"
-              type="text"
-              className="w-full bg-white/50 border border-white/50 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-burgundy"
-              placeholder="Enter your name"
-            />
-          </div>
-          <div>
-            <label className="block text-sm font-medium mb-2">
-              Select Service
-            </label>
-            <select
-              name="service"
-              className="w-full bg-white/50 border border-white/50 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-burgundy"
-            >
-              <option>Wig Installation (5,000 FRS)</option>
-              <option>Styling (10,000 FRS)</option>
-              <option>Buy a Wig</option>
-            </select>
-          </div>
-          <button
-            type="submit"
-            className="w-full bg-burgundy text-cream py-4 rounded-xl font-bold hover:scale-[1.02] transition-transform shadow-[0_10px_30px_rgba(91,16,48,0.3)]"
-          >
-            Send via WhatsApp
-          </button>
-        </form>
-      </div>
-    </section>
+    <select
+      name="service"
+      className="w-full bg-white/30 backdrop-blur-xl border border-white/40 rounded-xl px-4 py-3 text-charcoal appearance-none focus:outline-none focus:ring-2 focus:ring-burgundy cursor-pointer"
+      style={{
+        backgroundImage:
+          'url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%235B1030%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E")',
+        backgroundRepeat: "no-repeat",
+        backgroundPosition: "right .7rem top 50%",
+        backgroundSize: ".65rem auto",
+      }}
+    >
+      {/* Added explicit background to options so text is visible when the list opens */}
+      <option className="bg-cream text-charcoal">
+        Wig Installation (5,000 FRS)
+      </option>
+      <option className="bg-cream text-charcoal">Styling (10,000 FRS)</option>
+      <option className="bg-cream text-charcoal">Buy a Wig</option>
+    </select>
   );
 }

@@ -17,6 +17,21 @@ const services = [
     price: "From 20,000 FRS",
     desc: "Premium quality, hand-selected wigs.",
   },
+  {
+    title: "Braiding & Protective Styles",
+    price: "From 15,000 FRS",
+    desc: "Expert braids, twists, and protective styling for natural hair.",
+  },
+  {
+    title: "Hair Tool Sales",
+    price: "Varies",
+    desc: "Premium hair dryers, flat irons, curling irons, clippers, and steamers.",
+  },
+  {
+    title: "Makeup Artistry",
+    price: "15,000 FRS",
+    desc: "Flawless makeup application for weddings, events, and photoshoots.",
+  },
 ];
 
 export default function Services() {

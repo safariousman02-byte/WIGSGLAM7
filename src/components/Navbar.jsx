@@ -5,7 +5,7 @@ export default function Navbar() {
       {/* Glass effect container */}
       <div className="max-w-6xl mx-auto flex justify-between items-center bg-white/10 backdrop-blur-xl border border-white/20 rounded-full px-6 py-3 shadow-[0_20px_60px_rgba(91,16,48,0.15)]">
         <h1 className="font-serif text-2xl font-bold text-burgundy">
-          NICE BUEATY
+          NiceBueaty
         </h1>
         <div className="hidden md:flex gap-8 font-medium text-sm">
           <a href="#collection" className="hover:text-burgundy transition">

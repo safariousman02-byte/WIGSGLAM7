@@ -32,7 +32,6 @@ export default function App() {
       <Navbar />
       <Hero />
       <WigCollection />
-      <Services />
       <Gallery />
       <Testimonials />
       <Booking />

@@ -69,20 +69,20 @@ export default function Footer() {
             <li>safariousman02@gmail.com</li>
           </ul>
         </div>
-      </div>
 
-      <div>
-        <h3 className="font-bold text-[#C9A66B] mb-4 uppercase tracking-widest text-xs">
-          Shop
-        </h3>
-        <ul className="space-y-2 text-sm text-gray-400">
-          <li>Haire Clipper</li>
-          <li>Hair steamer</li>
-          <li>Hair Roller</li>
-          <li>Diffuser</li>
-          <li>Hot Air Brush</li>
-          <li>Hair Straightening Comb</li>
-        </ul>
+        <div>
+          <h3 className="font-bold text-[#C9A66B] mb-4 uppercase tracking-widest text-xs">
+            Shop
+          </h3>
+          <ul className="space-y-2 text-sm text-gray-400">
+            <li>Haire Clipper</li>
+            <li>Hair steamer</li>
+            <li>Hair Roller</li>
+            <li>Diffuser</li>
+            <li>Hot Air Brush</li>
+            <li>Hair Straightening Comb</li>
+          </ul>
+        </div>
       </div>
 
       {/* Bottom Bar */}
